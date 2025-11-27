@@ -1,0 +1,602 @@
+[
+{
+    "nome": "JavaScript",
+    "descricao": "O JS é a linguagem de programação da Web.",
+    "ano": 1995,
+    "link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+},
+{
+    "nome": "Python",
+    "descricao": "Python é uma linguagem de programação da ciência de dados e IA.",
+    "ano": 1991,
+    "link": "https://docs.python.org/3/"
+},
+{
+    "nome": "Java",
+    "descricao": "Java é uma linguagem de programação orientada a objetos, popular para aplicações corporativas e Android.",
+    "ano": 1995,
+    "link": "https://docs.oracle.com/en/java/"
+},
+{
+    "nome": "C#",
+    "descricao": "C# (C Sharp) é uma linguagem moderna desenvolvida pela Microsoft para o ecossistema .NET.",
+    "ano": 2000,
+    "link": "https://learn.microsoft.com/pt-br/dotnet/csharp/"
+},
+{
+    "nome": "PHP",
+    "descricao": "PHP é uma linguagem de script popular para desenvolvimento web do lado do servidor.",
+    "ano": 1995,
+    "link": "https://www.php.net/manual/pt_BR/"
+},
+{
+    "nome": "TypeScript",
+    "descricao": "TypeScript é um superset do JavaScript que adiciona tipagem estática opcional à linguagem.",
+    "ano": 2012,
+    "link": "https://www.typescriptlang.org/docs/"
+},
+{
+    "nome": "Go",
+    "descricao": "Go (ou Golang) é uma linguagem compilada desenvolvida pelo Google, focada em simplicidade e eficiência para sistemas concorrentes.",
+    "ano": 2009,
+    "link": "https://go.dev/doc/"
+},
+{
+    "nome": "Rust",
+    "descricao": "Rust é uma linguagem de programação focada em segurança, velocidade e concorrência, ideal para programação de sistemas.",
+    "ano": 2010,
+    "link": "https://doc.rust-lang.org/book/"
+},
+{
+    "nome": "Kotlin",
+    "descricao": "Kotlin é uma linguagem moderna desenvolvida pela JetBrains, interoperável com Java e oficial para desenvolvimento Android.",
+    "ano": 2011,
+    "link": "https://kotlinlang.org/docs/home.html"
+},
+{
+    "nome": "Swift",
+    "descricao": "Swift é uma linguagem de programação criada pela Apple para desenvolver apps para iOS, Mac, Apple TV e Apple Watch.",
+    "ano": 2014,
+    "link": "https://developer.apple.com/swift/documentation/"
+},
+{
+    "nome": "Ruby",
+    "descricao": "Ruby é uma linguagem de programação dinâmica e de código aberto com foco na simplicidade e produtividade.",
+    "ano": 1995,
+    "link": "https://www.ruby-lang.org/pt/documentation/"
+},
+{
+    "nome": "C++",
+    "descricao": "C++ é uma linguagem de programação de propósito geral, com recursos de programação de baixo e alto nível.",
+    "ano": 1985,
+    "link": "https://isocpp.org/get-started"
+},
+{
+    "nome": "C",
+    "descricao": "C é uma linguagem de programação procedural de propósito geral, fundamental para o desenvolvimento de sistemas operacionais.",
+    "ano": 1972,
+    "link": "https://devdocs.io/c/"
+},
+{
+    "nome": "Scala",
+    "descricao": "Scala é uma linguagem de programação que combina programação orientada a objetos e funcional em um pacote conciso.",
+    "ano": 2004,
+    "link": "https://docs.scala-lang.org/"
+},
+{
+    "nome": "R",
+    "descricao": "R é uma linguagem de programação e ambiente de software para computação estatística e gráficos.",
+    "ano": 1993,
+    "link": "https://www.r-project.org/other-docs.html"
+},
+{
+    "nome": "Perl",
+    "descricao": "Perl é uma família de linguagens de programação dinâmicas, interpretadas e de alto nível.",
+    "ano": 1987,
+    "link": "https://www.perl.org/docs.html"
+},
+{
+    "nome": "Haskell",
+    "descricao": "Haskell é uma linguagem de programação puramente funcional, com tipagem estática e avaliação preguiçosa.",
+    "ano": 1990,
+    "link": "https://www.haskell.org/documentation/"
+},
+{
+    "nome": "Lua",
+    "descricao": "Lua é uma linguagem de script leve, de alto nível e multiparadigma, projetada para ser incorporada em aplicações.",
+    "ano": 1993,
+    "link": "https://www.lua.org/docs.html"
+},
+{
+    "nome": "Dart",
+    "descricao": "Dart é uma linguagem de programação otimizada para cliente para criar aplicativos rápidos em qualquer plataforma.",
+    "ano": 2011,
+    "link": "https://dart.dev/guides"
+},
+{
+    "nome": "Elixir",
+    "descricao": "Elixir é uma linguagem dinâmica e funcional projetada para construir aplicações escaláveis e de fácil manutenção.",
+    "ano": 2012,
+    "link": "https://elixir-lang.org/docs.html"
+},
+{
+    "nome": "Clojure",
+    "descricao": "Clojure é um dialeto moderno da linguagem de programação Lisp, é uma linguagem funcional e dinâmica que roda na JVM.",
+    "ano": 2007,
+    "link": "https://clojure.org/guides/getting_started"
+},
+{
+    "nome": "F#",
+    "descricao": "F# é uma linguagem de programação funcional, de código aberto e multiplataforma no ecossistema .NET.",
+    "ano": 2005,
+    "link": "https://fsharp.org/docs/"
+},
+{
+    "nome": "Objective-C",
+    "descricao": "Objective-C é uma linguagem de programação orientada a objetos que adiciona mensagens no estilo Smalltalk à linguagem C.",
+    "ano": 1984,
+    "link": "https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html"
+},
+{
+    "nome": "Groovy",
+    "descricao": "Groovy é uma linguagem poderosa, opcionalmente tipada e dinâmica para a plataforma Java.",
+    "ano": 2003,
+    "link": "https://groovy-lang.org/documentation.html"
+},
+{
+    "nome": "MATLAB",
+    "descricao": "MATLAB é uma linguagem de programação de alto nível e ambiente interativo para computação numérica.",
+    "ano": 1984,
+    "link": "https://www.mathworks.com/help/matlab/"
+},
+{
+    "nome": "SQL",
+    "descricao": "SQL é uma linguagem padrão para gerenciar e manipular bancos de dados relacionais.",
+    "ano": 1974,
+    "link": "https://dev.mysql.com/doc/"
+},
+{
+    "nome": "PowerShell",
+    "descricao": "PowerShell é um framework de automação de tarefas e gerenciamento de configuração da Microsoft.",
+    "ano": 2006,
+    "link": "https://learn.microsoft.com/pt-br/powershell/"
+},
+{
+    "nome": "Assembly",
+    "descricao": "Assembly é uma linguagem de programação de baixo nível com forte correspondência ao código de máquina.",
+    "ano": 1949,
+    "link": "https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html"
+},
+{
+    "nome": "COBOL",
+    "descricao": "COBOL é uma das linguagens de programação mais antigas, projetada para aplicações de negócios.",
+    "ano": 1959,
+    "link": "https://www.ibm.com/docs/en/cobol-zos/6.4"
+},
+{
+    "nome": "Fortran",
+    "descricao": "Fortran é uma linguagem de programação de alto desempenho usada principalmente em computação científica e engenharia.",
+    "ano": 1957,
+    "link": "https://fortran-lang.org/en/docs/"
+},
+{
+    "nome": "Ada",
+    "descricao": "Ada é uma linguagem de programação estruturada, estática e de alto nível, projetada para sistemas embarcados e críticos.",
+    "ano": 1980,
+    "link": "https://www.adacore.com/docs"
+},
+{
+    "nome": "Julia",
+    "descricao": "Julia é uma linguagem de programação de alto desempenho para computação técnica, com sintaxe fácil de usar.",
+    "ano": 2012,
+    "link": "https://docs.julialang.org/"
+},
+{
+    "nome": "Shell Script",
+    "descricao": "Shell Script é uma linguagem de script usada para automatizar tarefas no sistema operacional Unix/Linux.",
+    "ano": 1971,
+    "link": "https://www.gnu.org/software/bash/manual/bash.html"
+},
+{
+    "nome": "VB.NET",
+    "descricao": "VB.NET é uma linguagem de programação orientada a objetos desenvolvida pela Microsoft como parte do .NET Framework.",
+    "ano": 2002,
+    "link": "https://learn.microsoft.com/pt-br/dotnet/visual-basic/"
+},
+{
+    "nome": "Delphi",
+    "descricao": "Delphi é uma linguagem de programação baseada em Object Pascal, usada para desenvolvimento rápido de aplicações.",
+    "ano": 1995,
+    "link": "https://docwiki.embarcadero.com/RADStudio/Sydney/en/Main_Page"
+},
+{
+    "nome": "Prolog",
+    "descricao": "Prolog é uma linguagem de programação lógica usada principalmente em inteligência artificial e linguística computacional.",
+    "ano": 1972,
+    "link": "https://www.swi-prolog.org/pldoc/doc_for?object=manual"
+},
+{
+    "nome": "Scheme",
+    "descricao": "Scheme é um dialeto minimalista da linguagem de programação Lisp, conhecido por sua simplicidade e poder expressivo.",
+    "ano": 1975,
+    "link": "https://scheme-lang.org/documentation.html"
+},
+{
+    "nome": "Scratch",
+    "descricao": "Scratch é uma linguagem de programação visual voltada para crianças e iniciantes, desenvolvida pelo MIT Media Lab.",
+    "ano": 2007,
+    "link": "https://scratch.mit.edu/ideas"
+},
+{
+    "nome": "ActionScript",
+    "descricao": "ActionScript é uma linguagem de programação usada principalmente para desenvolvimento de aplicações web.",
+    "ano": 1996,
+    "link": "https://en.wikipedia.org/wiki/ActionScript"
+},
+{
+    "nome": "D",
+    "descricao": "D é uma linguagem de programação de sistemas que combina a eficiência de C com a produtividade de Python.",
+    "ano": 2001,
+    "link": "https://dlang.org/"
+},
+{
+    "nome": "VBScript",
+    "descricao": "VBScript é uma linguagem de script desenvolvida pela Microsoft, baseada em Visual Basic.",
+    "ano": 1996,
+    "link": "https://learn.microsoft.com/en-us/previous-versions//d1wf56tt(v=vs.85)?redirectedfrom=MSDN"
+},
+{
+    "nome": "Tcl",
+    "descricao": "Tcl é uma linguagem de script dinâmica usada para desenvolvimento rápido de aplicações.",
+    "ano": 1988,
+    "link": "https://www.tcl.tk/doc/"
+},
+{
+    "nome": "Awk",
+    "descricao": "Awk é uma linguagem de programação de script usada para processamento de texto e geração de relatórios.",
+    "ano": 1977,
+    "link": "https://www.gnu.org/software/gawk/manual/gawk.html"
+},
+{
+    "nome": "ColdFusion",
+    "descricao": "ColdFusion é uma plataforma de desenvolvimento web que usa a linguagem de script CFML.",
+    "ano": 1995,
+    "link": "https://helpx.adobe.com/coldfusion/user-guide.html"
+},
+{
+    "nome": "Nim",
+    "descricao": "Nim é uma linguagem de programação compilada, eficiente e expressiva, que combina conceitos de linguagens imperativas, orientadas a objetos e funcionais.",
+    "ano": 2008,
+    "link": "https://nim-lang.org/docs.html"
+},
+{
+    "nome": "VHDL",
+    "descricao": "VHDL é uma linguagem de descrição de hardware usada para modelar sistemas eletrônicos.",
+    "ano": 1980,
+    "link": "https://www.eda-tutorials.com/vhdl/"
+},
+{
+    "nome": "Verilog",
+    "descricao": "Verilog é uma linguagem de descrição de hardware usada para modelar sistemas digitais.",
+    "ano": 1984,
+    "link": "https://www.eda-tutorials.com/verilog/"
+},
+{
+    "nome": "Elm",
+    "descricao": "Elm é uma linguagem de programação funcional para desenvolvimento web front-end, focada em simplicidade e robustez.",
+    "ano": 2012,
+    "link": "https://guide.elm-lang.org/"
+},
+{
+    "nome": "Crystal",
+    "descricao": "Crystal é uma linguagem de programação compilada, com sintaxe semelhante ao Ruby, focada em desempenho e segurança de tipos.",
+    "ano": 2014,
+    "link": "https://crystal-lang.org/docs/"
+},
+{
+    "nome": "ReasonML",
+    "descricao": "ReasonML é uma linguagem de programação desenvolvida pelo Facebook, baseada em OCaml, que oferece uma sintaxe mais amigável para desenvolvedores JavaScript.",
+    "ano": 2016,
+    "link": "https://reasonml.github.io/docs/en/what-is-reasonml"
+},
+{
+    "nome": "Zig",
+    "descricao": "Zig é uma linguagem de programação de sistemas que visa ser simples, eficiente e segura, com foco em desempenho e controle de baixo nível.",
+    "ano": 2015,
+    "link": "https://ziglang.org/documentation/"
+},
+{
+    "nome": "Bash",
+    "descricao": "Bash é um shell Unix e linguagem de script amplamente utilizado para automação de tarefas em sistemas Linux e macOS.",
+    "ano": 1989,
+    "link": "https://www.gnu.org/software/bash/manual/bash.html"
+},
+{
+    "nome": "OCaml",
+    "descricao": "OCaml é uma linguagem funcional com suporte a programação imperativa e orientação a objetos.",
+    "ano": 1996,
+    "link": "https://ocaml.org/docs/"
+},
+{
+    "nome": "Erlang",
+    "descricao": "Erlang é usada para sistemas concorrentes, distribuídos e tolerantes a falhas.",
+    "ano": 1986,
+    "link": "https://www.erlang.org/docs"
+},
+{
+    "nome": "Standard ML",
+    "descricao": "Standard ML é uma linguagem funcional com um sistema de tipos forte e inferência de tipos.",
+    "ano": 1973,
+    "link": "https://smlfamily.github.io/"
+},
+{
+    "nome": "Common Lisp",
+    "descricao": "Common Lisp é um dialeto poderoso de Lisp, usado em IA e desenvolvimento de aplicações expansíveis.",
+    "ano": 1984,
+    "link": "https://common-lisp.net/documentation/"
+},
+{
+    "nome": "Smalltalk",
+    "descricao": "Smalltalk é uma linguagem orientada a objetos pura, influente no design de OO moderno.",
+    "ano": 1972,
+    "link": "https://squeak.org/documentation/"
+},
+{
+    "nome": "Eiffel",
+    "descricao": "Eiffel enfatiza design por contrato e programação orientada a objetos robusta.",
+    "ano": 1985,
+    "link": "https://www.eiffel.org/documentation"
+},
+{
+    "nome": "Modula-2",
+    "descricao": "Modula-2 é uma linguagem modular de sistemas, antecessora de muitas linguagens modernas.",
+    "ano": 1978,
+    "link": "https://www.modula2.org/"
+},
+{
+    "nome": "Logo",
+    "descricao": "Logo é uma linguagem educacional conhecida pela tartaruga gráfica para ensino de programação.",
+    "ano": 1967,
+    "link": "https://el.media.mit.edu/logo-foundation/resources/"
+},
+{
+    "nome": "PL/I",
+    "descricao": "PL/I é uma linguagem multiparadigma usada historicamente em ambientes empresariais e científicos.",
+    "ano": 1964,
+    "link": "https://en.wikipedia.org/wiki/PL/I"
+},
+{
+    "nome": "Q#",
+    "descricao": "Q# é a linguagem de programação desenvolvida pela Microsoft para computação quântica.",
+    "ano": 2017,
+    "link": "https://learn.microsoft.com/quantum/"
+},
+{
+    "nome": "Haxe",
+    "descricao": "Haxe é uma linguagem multiplataforma que compila para várias targets (JS, C++, Java, etc.).",
+    "ano": 2005,
+    "link": "https://haxe.org/documentation/"
+},
+{
+    "nome": "Chapel",
+    "descricao": "Chapel é projetada para programação paralela e de alto desempenho em larga escala.",
+    "ano": 2009,
+    "link": "https://chapel-lang.org/docs/"
+},
+{
+    "nome": "ATS",
+    "descricao": "ATS combina tipos dependentes e verificação estática para escrita de código seguro e eficiente.",
+    "ano": 2008,
+    "link": "https://ats-lang.org/"
+},
+{
+    "nome": "Pike",
+    "descricao": "Pike é uma linguagem dinâmica usada para aplicações de rede, sistemas e ferramentas.",
+    "ano": 1994,
+    "link": "https://pike.ida.liu.se/"
+},
+{
+    "nome": "Io",
+    "descricao": "Io é uma linguagem minimalista e baseada em protótipos, focada em extensibilidade.",
+    "ano": 2002,
+    "link": "https://iolanguage.org/"
+},
+{
+    "nome": "MUMPS",
+    "descricao": "MUMPS (M) é uma linguagem veterana para sistemas de saúde e bancos de dados embutidos.",
+    "ano": 1966,
+    "link": "https://www.mumps.org/"
+},
+{
+    "nome": "QBasic",
+    "descricao": "QBasic é um dialeto da família BASIC, usado historicamente para ensino e pequenos utilitários.",
+    "ano": 1991,
+    "link": "https://en.wikipedia.org/wiki/QBasic"
+},
+{
+    "nome": "SAS",
+    "descricao": "SAS é uma linguagem e ambiente para análise estatística e ciência de dados empresariais.",
+    "ano": 1976,
+    "link": "https://support.sas.com/documentation/"
+},
+{
+    "nome": "Stata",
+    "descricao": "Stata é uma linguagem e software para análise estatística e econometria.",
+    "ano": 1985,
+    "link": "https://www.stata.com/manuals/"
+},
+{
+    "nome": "ABAP",
+    "descricao": "ABAP é a linguagem de programação da plataforma SAP para aplicações empresariais.",
+    "ano": 1983,
+    "link": "https://help.sap.com/docs/abap"
+},
+{
+    "nome": "Racket",
+    "descricao": "Racket é uma linguagem derivada de Scheme focada em pesquisa e ensino de linguagens.",
+    "ano": 1995,
+    "link": "https://racket-lang.org/docs/"
+},
+{
+    "nome": "LiveCode",
+    "descricao": "LiveCode é uma linguagem de script orientada a eventos com foco em desenvolvimento rápido de aplicações.",
+    "ano": 2006,
+    "link": "https://livecode.com/learn/"
+},
+{
+    "nome": "MQL4",
+    "descricao": "MQL4 é a linguagem de script para automação de estratégias na plataforma MetaTrader 4.",
+    "ano": 2005,
+    "link": "https://docs.mql4.com/"
+},
+{
+    "nome": "MQL5",
+    "descricao": "MQL5 é a linguagem para automação e criação de indicadores na plataforma MetaTrader 5.",
+    "ano": 2010,
+    "link": "https://www.mql5.com/en/docs"
+},
+{
+    "nome": "Vala",
+    "descricao": "Vala oferece sintaxe moderna com ligação ao GNOME/GLib, gerando código C eficiente.",
+    "ano": 2006,
+    "link": "https://wiki.gnome.org/Projects/Vala"
+},
+{
+    "nome": "SPARK",
+    "descricao": "SPARK é um subconjunto de Ada para desenvolvimento de software crítico com provas formais.",
+    "ano": 1994,
+    "link": "https://www.adacore.com/sparkpro"
+},
+{
+    "nome": "AutoHotkey",
+    "descricao": "AutoHotkey é uma linguagem de script para automação de tarefas no Windows.",
+    "ano": 2003,
+    "link": "https://www.autohotkey.com/docs/"
+},
+{
+    "nome": "Nix",
+    "descricao": "Nix é uma linguagem de configuração funcional usada pelo gerenciador de pacotes Nix/NixOS.",
+    "ano": 2003,
+    "link": "https://nixos.org/manual/nix/stable/"
+},
+{
+    "nome": "Pony",
+    "descricao": "Pony é uma linguagem orientada a atores com segurança de tipos para concorrência segura.",
+    "ano": 2013,
+    "link": "https://www.ponylang.io/documentation/"
+},
+{
+    "nome": "REBOL",
+    "descricao": "REBOL é uma linguagem para comunicação e processamento de dados com sintaxe concisa.",
+    "ano": 1997,
+    "link": "https://www.rebol.com/"
+},
+{
+    "nome": "Red",
+    "descricao": "Red é influenciada por REBOL e foca em facilidade de uso e compilação nativa.",
+    "ano": 2011,
+    "link": "https://www.red-lang.org/what-is-red.html"
+},
+{
+    "nome": "XSLT",
+    "descricao": "XSLT é uma linguagem de transformação de XML padronizada pelo W3C.",
+    "ano": 1998,
+    "link": "https://www.w3.org/TR/xslt-30/"
+},
+{
+    "nome": "XQuery",
+    "descricao": "XQuery é usada para consulta e processamento de dados XML e nativos em bancos XML.",
+    "ano": 2004,
+    "link": "https://www.w3.org/TR/xquery-30/"
+},
+{
+    "nome": "PostScript",
+    "descricao": "PostScript é uma linguagem de descrição de página usada em impressão e gráficos.",
+    "ano": 1982,
+    "link": "https://www.adobe.com/content/dam/acom/en/devnet/postscript/pdfs/PLRM.pdf"
+},
+{
+    "nome": "GDScript",
+    "descricao": "GDScript é a linguagem de script integrada do motor de jogos Godot, simples e eficiente.",
+    "ano": 2014,
+    "link": "https://docs.godotengine.org/en/stable/getting_started/scripting/gdscript/"
+},
+{
+    "nome": "Hack",
+    "descricao": "Hack é um dialeto do PHP criado pelo Facebook com tipagem gradual e verificações estáticas.",
+    "ano": 2014,
+    "link": "https://docs.hhvm.com/hack/"
+},
+{
+    "nome": "SuperCollider",
+    "descricao": "SuperCollider é uma linguagem para síntese de áudio e composição algorítmica.",
+    "ano": 1996,
+    "link": "https://supercollider.github.io/"
+},
+{
+    "nome": "Ladder Logic",
+    "descricao": "Ladder Logic é uma linguagem gráfica usada em controladores lógicos programáveis (CLPs).",
+    "ano": 1960,
+    "link": "https://en.wikipedia.org/wiki/Ladder_logic"
+},
+{
+    "nome": "LabVIEW",
+    "descricao": "LabVIEW é uma linguagem gráfica para instrumentação e controle desenvolvida pela NI.",
+    "ano": 1986,
+    "link": "https://www.ni.com/en-us/support/documentation.html"
+},
+{
+    "nome": "Maple",
+    "descricao": "Maple é uma linguagem e sistema para matemática simbólica e numérica.",
+    "ano": 1981,
+    "link": "https://www.maplesoft.com/support/help/"
+},
+{
+    "nome": "Wolfram Language",
+    "descricao": "Wolfram Language é a linguagem por trás do Mathematica, voltada para computação simbólica e algorítmica.",
+    "ano": 2014,
+    "link": "https://reference.wolfram.com/language/"
+},
+{
+    "nome": "PicoLisp",
+    "descricao": "PicoLisp é uma implementação pequena e elegante de Lisp com foco em simplicidade.",
+    "ano": 2000,
+    "link": "https://picolisp.com/"
+},
+{
+    "nome": "Befunge",
+    "descricao": "Befunge é uma linguagem esotérica baseada em fluxo de controle bidimensional.",
+    "ano": 1993,
+    "link": "https://esolangs.org/wiki/Befunge"
+},
+{
+    "nome": "INTERCAL",
+    "descricao": "INTERCAL é uma linguagem esotérica criada para satirizar convenções de linguagens de programação.",
+    "ano": 1972,
+    "link": "https://www.catb.org/~esr/intercal/"
+},
+{
+    "nome": "TeX",
+    "descricao": "TeX é uma linguagem de marcação/programação para composição tipográfica de alta qualidade.",
+    "ano": 1978,
+    "link": "https://www.tug.org/texlive/doc/"
+},
+{
+    "nome": "Squirrel",
+    "descricao": "Squirrel é uma linguagem leve orientada a scripts, usada em jogos e aplicações embarcadas.",
+    "ano": 2003,
+    "link": "https://squirrel-lang.org/documentation/"
+},
+{
+    "nome": "ChucK",
+    "descricao": "ChucK é uma linguagem de programação para áudio em tempo real e composição sonora.",
+    "ano": 2003,
+    "link": "https://chuck.cs.princeton.edu/doc/"
+},
+{
+    "nome": "OpenCL",
+    "descricao": "OpenCL é uma linguagem e API para computação heterogênea em CPUs, GPUs e aceleradores.",
+    "ano": 2008,
+    "link": "https://www.khronos.org/opencl/"
+}
+]
